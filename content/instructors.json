@@ -3,6 +3,7 @@
   "heading": "Instructors",
   "people": [
     {
+      "instagram_label": "Connect with Lynn",
       "bio": [
         "Ready to transform the way you move?\n\nAs a Nationally Certified Pilates Teacher (NCPT) and a comprehensively certified Classical Pilates Instructor, I don’t just teach Pilates—I live it. I earned my Advanced Classical Teacher Training and have apprenticed under legends like Jennifer Kries and Clare Dunphy Hemani, placing me in the rare lineage of 3rd-generation classically trained instructors.\n\nAt Classical Pilates of Long Island, I have helped movers of all kinds—students seeking strength, balance, pain relief, and body awareness—as well as Pilates professionals eager to deepen their practice and teaching. \n",
         "After years of seeing where students struggled and where they succeeded, I created the Pilates Intelligence program™ to provide a clear path to strength and measurable progress.",
@@ -11,17 +12,17 @@
       "button_id": "train-lynn",
       "button_class": "btn btn-book ibtn alt-b",
       "name": "Lynn Melfi",
-      "photo": "/images/headshot.jpg",
+      "photo": "/images/uploads/5afb09df-d95c-4a95-9c6d-f9a955a81c2f-1_all_42483.jpg",
       "button": "Train with Lynn",
+      "instagram": "https://www.instagram.com/classicalpilatesli",
       "role": "Owner & lead instructor",
       "photo_position": "38% 30%",
       "link": "#lynnbook",
       "photo_alt": "Lynn Melfi, owner and instructor",
-      "credentials": "NCPT · Third-generation Classical Instructor · 16+ years teaching",
-      "instagram": "https://www.instagram.com/classicalpilatesli",
-      "instagram_label": "Connect with Lynn"
+      "credentials": "NCPT · Third-generation Classical Instructor · 16+ years teaching"
     },
     {
+      "instagram_label": "Connect with Jen",
       "bio": [
         "Jen has over two decades of experience in movement and wellness. Pilates resolved her own chronic nerve pain when nothing else could, and that shapes how she teaches: with compassion, precision and a whole-body perspective.",
         "She specializes in supporting women through every stage of life, from fertility and perimenopause to stress recovery and beyond.",
@@ -32,13 +33,12 @@
       "name": "Jen Ward",
       "photo": "/images/jen-ward-head.jpg",
       "button": "See all Wellness Services with Jen",
+      "instagram": "https://www.instagram.com/beingelemental",
       "role": "Wellness Pilates",
       "photo_position": "",
       "link": "#jenall",
       "photo_alt": "Jen Ward, Wellness Pilates instructor",
-      "credentials": "Classical Pilates Instructor · Licensed Acupuncturist · Ayurvedic Practitioner · Pelvic Floor Specialist",
-      "instagram": "https://www.instagram.com/beingelemental",
-      "instagram_label": "Connect with Jen"
+      "credentials": "Classical Pilates Instructor · Licensed Acupuncturist · Ayurvedic Practitioner · Pelvic Floor Specialist"
     }
   ]
 }
