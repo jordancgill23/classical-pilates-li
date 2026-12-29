@@ -448,6 +448,31 @@
                   ]
                 }
               ]
+            },
+            {
+              "name": "slides",
+              "label": "Photo slideshow (next to the text)",
+              "widget": "list",
+              "required": false,
+              "summary": "{{fields.alt}}",
+              "fields": [
+                {
+                  "name": "image",
+                  "label": "Photo",
+                  "widget": "image"
+                },
+                {
+                  "name": "alt",
+                  "label": "Short description",
+                  "widget": "string"
+                },
+                {
+                  "name": "position",
+                  "label": "position",
+                  "widget": "hidden",
+                  "default": "50% 50%"
+                }
+              ]
             }
           ]
         },

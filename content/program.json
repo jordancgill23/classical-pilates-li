@@ -7,5 +7,32 @@
     "The result is a more interactive and engaging class experience where you take ownership of your practice instead of simply following along.",
     "You'll see your exercises, understand your progression, and track your progress from session to session. As your strength, skill, and confidence improve, you'll watch yourself achieve things that once felt impossible."
   ],
-  "closing": "When you can see your path, progress becomes inevitable."
+  "closing": "When you can see your path, progress becomes inevitable.",
+  "slides": [
+    {
+      "image": "/images/uploads/5afb09df-d95c-4a95-9c6d-f9a955a81c2f-1_all_42415.jpg",
+      "alt": "Lynn on the reformer",
+      "position": "50% 50%"
+    },
+    {
+      "image": "/images/uploads/5afb09df-d95c-4a95-9c6d-f9a955a81c2f-1_all_42431.jpg",
+      "alt": "Side stretch on the spine corrector",
+      "position": "50% 50%"
+    },
+    {
+      "image": "/images/uploads/5afb09df-d95c-4a95-9c6d-f9a955a81c2f-1_all_42461.jpg",
+      "alt": "Side bend on the ladder barrel",
+      "position": "50% 50%"
+    },
+    {
+      "image": "/images/uploads/5afb09df-d95c-4a95-9c6d-f9a955a81c2f-1_all_42427.jpg",
+      "alt": "Stretch on the reformer",
+      "position": "50% 50%"
+    },
+    {
+      "image": "/images/uploads/5afb09df-d95c-4a95-9c6d-f9a955a81c2f-1_all_42483.jpg",
+      "alt": "Lynn seated on the ladder barrel",
+      "position": "50% 30%"
+    }
+  ]
 }
