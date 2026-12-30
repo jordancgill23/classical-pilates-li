@@ -70,6 +70,26 @@
               "widget": "string"
             },
             {
+              "name": "max_word",
+              "label": "Counter word (next to the 3)",
+              "widget": "string",
+              "required": false,
+              "default": "Max."
+            },
+            {
+              "name": "max_label",
+              "label": "Counter caption",
+              "widget": "string",
+              "required": false,
+              "default": "people per session"
+            },
+            {
+              "name": "max_number",
+              "label": "max_number",
+              "widget": "hidden",
+              "default": "3"
+            },
+            {
               "name": "heading",
               "label": "Headline",
               "widget": "text"
