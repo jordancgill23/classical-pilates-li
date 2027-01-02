@@ -78,8 +78,8 @@
         "note": "drop-in"
       },
       {
-        "amount": "$115",
-        "note": "/ 4 classes *HSA/FSA Eligible"
+        "amount": "$115 *HSA/FSA Eligible",
+        "note": "/ 4 classes "
       }
     ],
     "description": "Accelerate your progress and see results faster by doubling up on your weekly practice. After attending your regular session during the week, join our Saturday Open Studio to work independently using the Pilates Intelligence program™ on your tablet.",
@@ -99,7 +99,7 @@
     "description": "Take your teaching beyond certification.",
     "bullets": [
       "Designed for Pilates professionals who want to deepen their understanding of the Classical Pilates Method, strengthen their personal practice, and teach with greater confidence and clarity.",
-      "Mentorship sessions provide individualized guidance, hands-on support, and dedicated open-studio time to explore and refine your practice on all apparatus."
+      "Mentorship sessions provide individualized guidance, hands-on support, and dedicated open-studio time to explore and refine your practice on all apparatus.\n*HSA/FSA Eligible"
     ],
     "button": "Request a Mentoring Session"
   },
