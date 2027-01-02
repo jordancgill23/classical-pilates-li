@@ -75,10 +75,10 @@
     "prices": [
       {
         "amount": "$30",
-        "note": "drop-in"
+        "note": "drop-in *HSA/FSA Eligible"
       },
       {
-        "amount": "$115 *HSA/FSA Eligible",
+        "amount": "$115 ",
         "note": "/ 4 classes "
       }
     ],
