@@ -1,10 +1,10 @@
 {
-  "label": "Classes & pricing",
+  "label": "Classes & pricing ",
   "heading": "Simple, *honest* pricing.",
   "cards": [
     {
       "details": "Your first visit",
-      "price_note": "",
+      "price_note": "*HSA/FSA Eligible",
       "price": "$40",
       "button_class": "btn btn-book alt-b",
       "name": "Classical Pilates First Session",
@@ -21,7 +21,7 @@
     },
     {
       "details": "Max 3 clients per session",
-      "price_note": "/ 4 sessions",
+      "price_note": "/ 4 sessions *HSA/FSA Eligible",
       "price": "$150",
       "button_class": "btn btn-book alt-w",
       "name": "Classical Pilates Open-Level Group Sessions",
@@ -37,7 +37,7 @@
     },
     {
       "details": "Or 4 for $360",
-      "price_note": "/ 50 min",
+      "price_note": "/ 50 min *HSA/FSA Eligible",
       "price": "$100",
       "button_class": "btn btn-book alt-b",
       "name": "Classical Pilates Reserved 50-Min Private Session",
@@ -54,7 +54,7 @@
     },
     {
       "details": "Or 4 for $180",
-      "price_note": "/ 30 min",
+      "price_note": "/ 30 min *HSA/FSA Eligible",
       "price": "$50",
       "button_class": "btn btn-book alt-w",
       "name": "Classical Pilates Reserved 30-Min Private Session",
@@ -79,7 +79,7 @@
       },
       {
         "amount": "$115",
-        "note": "/ 4 classes"
+        "note": "/ 4 classes *HSA/FSA Eligible"
       }
     ],
     "description": "Accelerate your progress and see results faster by doubling up on your weekly practice. After attending your regular session during the week, join our Saturday Open Studio to work independently using the Pilates Intelligence program™ on your tablet.",
@@ -110,7 +110,7 @@
     "bullets": [
       "Women's Wellness with Jen: Pilates Session \nMore than exercise, this is an integrated wellness experience. ",
       "Wellness Workshops with Jen\n",
-      "See Vagaro for scheduled offerings"
+      "See Vagaro for scheduled offerings\n*HSA/FSA Eligible"
     ],
     "button": "Book your first wellness session"
   },
